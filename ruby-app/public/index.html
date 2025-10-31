@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EOL Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>EOL Dashboard</h1>
+            <p class="subtitle">Monitor End-of-Life status for your Ruby and Rails projects</p>
+        </header>
+
+        <div class="controls">
+            <div class="sort-controls">
+                <label for="sortBy">Sort by:</label>
+                <select id="sortBy">
+                    <option value="urgency">Urgency</option>
+                    <option value="name">Repository Name</option>
+                    <option value="ruby-eol">Ruby EOL Date</option>
+                    <option value="rails-eol">Rails EOL Date</option>
+                    <option value="debian-eol">Debian EOL Date</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="summary" class="summary"></div>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Fetching repository data...</p>
+        </div>
+
+        <div id="dashboard" class="dashboard"></div>
+
+        <footer>
+            <p>Data from <a href="https://endoflife.date" target="_blank">endoflife.date</a> |
+            <a href="https://github.com" target="_blank">GitHub</a></p>
+        </footer>
+    </div>
+
+    <script src="js/client.js"></script>
+</body>
+</html>

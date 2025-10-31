@@ -1,0 +1,19 @@
+# Keep environment variables and config private
+**/token.js
+**/config.js
+**/.env
+**/notifications.json
+
+# Logs
+**/log/
+**/*.log
+
+# macOS
+**/.DS_Store
+
+# Editor files
+**/.vscode/
+**/.idea/
+**/*.swp
+**/*.swo
+**/*~

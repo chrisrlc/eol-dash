@@ -1,0 +1,28 @@
+source 'https://rubygems.org'
+
+# Note: This Gemfile is compatible with Ruby 2.6+
+# For best results, use Ruby 2.7+ (recommended)
+
+# Web server (using older versions compatible with Ruby 2.6)
+gem 'sinatra', '~> 2.2'
+gem 'sinatra-contrib', '~> 2.2'
+gem 'puma', '~> 5.6'
+
+# Email
+gem 'mail', '~> 2.7'
+
+# Environment and configuration
+gem 'dotenv', '~> 2.8'
+
+# HTTP requests
+gem 'httparty', '~> 0.20'
+
+# Cron scheduling
+gem 'whenever', '~> 1.0', require: false
+
+# Timezone support
+gem 'tzinfo', '~> 1.2'
+gem 'tzinfo-data'
+
+# JSON parsing (use built-in JSON for Ruby 2.6+)
+gem 'json'

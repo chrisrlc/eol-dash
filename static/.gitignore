@@ -1,0 +1,13 @@
+# Keep the GitHub token and config private
+token.js
+config.js
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

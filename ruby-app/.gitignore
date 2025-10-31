@@ -1,0 +1,25 @@
+# Keep the config private
+config.js
+
+# Environment variables and secrets (GitHub token is here now)
+.env
+
+# Notification tracking
+notifications.json
+
+# Ruby dependencies
+Gemfile.lock
+
+# Logs
+log/
+*.log
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
